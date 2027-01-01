@@ -2,6 +2,8 @@
 
 [中文教程](README.zh-CN.md) · Node.js 22+ · Runs offline · No dependencies
 
+[Next lab · Does “paid monthly” mean a monthly salary?](labs/pay-period/README.md)
+
 A recruiter changes a job from **不限工作地点** (work from anywhere) to **需在新加坡居住** (must live in Singapore). Two translation requests are running. The new one finishes first, so the page looks correct. Then the old one finishes. Does the job silently become open to everyone again?
 
 Run the two implementations against the same fictional job.
